@@ -6,6 +6,9 @@
 <title>Live Sites | Carolina Cravens, Creative Technologist in Dallas</title>
 <meta name="description" content="Fourteen live websites built by Carolina Cravens: client brand sites, bilingual sites, an interactive site plan, a book launch page and custom invitations. Every one is running right now.">
 <link rel="canonical" href="https://creativecravens.com/sites.html">
+<link rel="alternate" hreflang="en" href="https://creativecravens.com/sites.html">
+<link rel="alternate" hreflang="es" href="https://creativecravens.com/sites-es.html">
+<link rel="alternate" hreflang="x-default" href="https://creativecravens.com/sites.html">
 <meta property="og:title" content="Live Sites | Carolina Cravens">
 <meta property="og:description" content="Fourteen live websites. Client brand sites, bilingual sites, interactive tools and custom invitations.">
 <meta property="og:type" content="website">
@@ -64,6 +67,10 @@ ul{margin:0;padding:0;list-style:none}
 }
 .top nav a:hover{color:var(--ink,#f2f1ec);background:rgba(242,241,236,.06)}
 .top nav a.pill{background:var(--aurora-mint,#3dffb4);color:var(--on-accent,#0a0b10);font-weight:500}
+.lang{display:inline-flex;border:1px solid var(--line,#262a36);border-radius:var(--radius-pill,999px);overflow:hidden;flex:none}
+.lang a{padding:7px 11px!important;border-radius:0!important;background:transparent;font-weight:500}
+.lang a[aria-current="page"]{background:var(--aurora-magenta,#ff4fd8);color:var(--on-accent,#0a0b10)}
+.lang a[aria-current="page"]:hover{background:var(--aurora-magenta,#ff4fd8);color:var(--on-accent,#0a0b10)}
 .top nav a.pill:hover{background:var(--aurora-mint,#3dffb4);box-shadow:var(--glow-mint,0 0 48px rgba(61,255,180,.35))}
 
 /* ---------- aurora light ---------- */
@@ -209,7 +216,8 @@ footer a:hover{color:var(--ink,#f2f1ec)}
   .stats{grid-template-columns:minmax(0,1fr);gap:16px}
   .stats > div{display:flex;align-items:baseline;gap:12px}
   .stats dd{margin-top:0}
-  .top nav a:not(.pill){display:none}
+  .top nav a:not(.pill):not(.lang a){display:none}
+  .lang{display:inline-flex}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -233,6 +241,7 @@ footer a:hover{color:var(--ink,#f2f1ec)}
       <a href="creative-technologist.html">Work</a>
       <a href="web-design-services.html">Services</a>
       <a href="resume.html">Resume</a>
+      <span class="lang"><a href="sites.html" hreflang="en" aria-current="page">EN</a><a href="sites-es.html" hreflang="es" lang="es">ES</a></span>
       <a class="pill" href="contact.html">Start a project</a>
     </nav>
   </div>
