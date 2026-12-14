@@ -32,7 +32,7 @@ header{border-bottom:1px solid var(--line);position:relative;z-index:3}
 .bar{height:84px;font-size:14px;font-weight:500}
 .brand{font-weight:680;font-size:20px;letter-spacing:-1px;gap:12px}
 svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7}
-.brand svg{width:44px;height:auto}
+.brand svg{width:44px;height:auto}.brand .mark{height:46px;width:auto;display:block;flex:none}
 nav{gap:2.5vw;color:var(--muted)}
 .current{color:white;position:relative}
 .current:after{content:'';position:absolute;background:var(--accent);height:2px;left:0;right:0;bottom:-9px}
@@ -97,7 +97,7 @@ a:hover,button:hover{color:var(--accent)}
 .gallery{grid-template-columns:repeat(2,1fr)}
 .bar,.filters button{font-size:13px}
 .brand{font-size:17px;gap:7px}
-.brand svg{width:35px}
+.brand svg{width:35px}.brand .mark{height:38px}
 .actions,.toolbar{gap:14px}
 .filters button{padding:0 12px}
 .view{padding-left:10px}
@@ -150,7 +150,7 @@ footer{font-size:12px}
 <!-- Inter by The Inter Project Authors, SIL Open Font License 1.1. Full licence: inter-OFL.txt --></head>
 <body id="top">
 <a class="skip" href="#projects">Saltar a los proyectos</a>
-<header><div class="wrap bar"><a class="brand" href="index.html"><svg viewBox="0 0 54 36" aria-hidden="true"><path d="M29 7A15 15 0 1 0 29 29 M50 7A15 15 0 1 0 50 29" stroke-width="6"/></svg>Carolina Cravens</a>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img class="mark" src="cc-bubble-520.webp" srcset="cc-bubble-520.webp 520w, cc-bubble-760.webp 760w" sizes="46px" width="520" height="596" alt="" aria-hidden="true" decoding="async">Carolina Cravens</a>
 <nav id="menu"><a href="es.html">Trabajo</a><a class="current" aria-current="page" href="#projects">Sitios en vivo</a><a href="web-design-services.html">Servicios</a><a href="resume-es.html">Currículum</a><a class="mobile-contact" href="contact.html">Empecemos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5H19V18"/></svg></a></nav>
 <div class="actions"><span class="lang"><a href="sites.html" hreflang="en" lang="en" aria-label="English">EN</a> <i>/</i> ES</span><a class="btn contact" href="contact.html">Empecemos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5H19V18"/></svg></a><button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menú"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></svg></button></div></div></header>
 <main>
@@ -225,7 +225,7 @@ footer{font-size:12px}
 <section class="end"><div class="wrap"><div class="label"><b></b>Trabajemos juntos</div>
 <h2>¿Qué estás construyendo<span>?</span></h2><p>Dime qué necesitas, para quién es y cuándo quieres lanzarlo. Te mando una cotización.</p>
 <div class="ctas"><a class="btn contact" href="contact.html">Empecemos <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5H19V18"/></svg></a><a class="secondary" href="web-design-services.html">Ver los precios <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19L19 5M6 5H19V18"/></svg></a></div></div></section>
-</main><footer class="wrap"><a class="brand" href="index.html"><svg viewBox="0 0 54 36" aria-hidden="true"><path d="M29 7A15 15 0 1 0 29 29 M50 7A15 15 0 1 0 50 29" stroke-width="6"/></svg>Carolina Cravens</a><a href="#top">Volver arriba ↑</a></footer><script>const gallery = document.querySelector('.gallery')
+</main><footer class="wrap"><a class="brand" href="index.html"><img class="mark" src="cc-bubble-520.webp" srcset="cc-bubble-520.webp 520w, cc-bubble-760.webp 760w" sizes="46px" width="520" height="596" alt="" aria-hidden="true" loading="lazy" decoding="async">Carolina Cravens</a><a href="#top">Volver arriba ↑</a></footer><script>const gallery = document.querySelector('.gallery')
 const cards = [...gallery.querySelectorAll('.card')]
 function select(group, onSelect) {
   const buttons = document.querySelectorAll(group + ' button')
