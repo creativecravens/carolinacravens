@@ -139,6 +139,17 @@ h2.sec .serif { font-family: var(--serif); font-style: italic; font-weight: 400;
 .tag { border: 1px solid var(--line); border-radius: 999px; padding: .45rem .95rem; font-size: .86rem; color: var(--muted); }
 .tag.hot { border-color: rgba(255,79,216,.5); color: var(--ink); }
 
+/* LIVE WORK LIST */
+.sites { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; margin-top: 2.4rem; }
+.site { background: var(--surface); padding: clamp(18px, 2.4vw, 26px); text-decoration: none; display: grid; gap: .4rem; align-content: start; transition: background .18s; }
+.site:hover { background: #1a1d28; }
+.site:hover .s-name { color: var(--mint); }
+.s-idx { font-family: var(--mono); font-size: .68rem; color: var(--red); letter-spacing: .1em; }
+.s-name { font-weight: 700; font-size: 1.08rem; letter-spacing: -.02em; transition: color .18s; }
+.s-desc { color: var(--muted); font-size: .92rem; line-height: 1.5; }
+.s-tag { font-family: var(--mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--magenta); margin-top: .3rem; }
+@media (max-width: 760px) { .sites { grid-template-columns: 1fr; } }
+
 /* CONTACT */
 .contact { border: 1px solid var(--line); border-radius: 20px; padding: clamp(28px, 5vw, 60px); background: var(--glass); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); text-align: center; }
 .contact h2 { font-size: clamp(1.8rem, 4.6vw, 3rem); letter-spacing: -.04em; line-height: 1.05; font-weight: 800; }
@@ -296,6 +307,82 @@ html:not(.js) .reveal { opacity: 1; transform: none; }
         <div class="what" data-en="Co-founder and UX/UI designer. Ran a web studio from client relationship through delivery, which is where the build side of my practice comes from." data-es="Cofundadora y dise&ntilde;adora UX/UI. Dirig&iacute; un estudio web desde la relaci&oacute;n con el cliente hasta la entrega, y de ah&iacute; viene el lado t&eacute;cnico de mi pr&aacute;ctica.">Co-founder and UX/UI designer. Ran a web studio from client relationship through delivery, which is where the build side of my practice comes from.</div>
         <div class="when" data-en="2021 to 2023" data-es="2021 a 2023">2021 to 2023</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="sec-label" data-en="Live work" data-es="Trabajo en vivo">Live work</p>
+    <h2 class="sec"><span data-en="Open any of them." data-es="Abra cualquiera." >Open any of them.</span> <span class="serif" data-en="They are all live." data-es="Todos est&aacute;n en l&iacute;nea.">They are all live.</span></h2>
+    <p class="sec-intro" data-en="Sites I designed and built, running in production for the people who paid for them. Most are hand coded, not assembled from a template." data-es="Sitios que dise&ntilde;&eacute; y constru&iacute;, funcionando en producci&oacute;n para quienes los pagaron. La mayor&iacute;a est&aacute;n escritos a mano, no armados desde una plantilla.">Sites I designed and built, running in production for the people who paid for them. Most are hand coded, not assembled from a template.</p>
+    <div class="sites">
+      <a class="site reveal" href="https://creativecravens.github.io/Jennifer-Edugie-Portfolio/" target="_blank" rel="noopener">
+        <span class="s-idx">01</span>
+        <span class="s-name">Jennifer Edugie</span>
+        <span class="s-desc" data-en="Portfolio for a commercial interior designer. A three-floor drawing set sits behind a floor picker and each plan opens at full size." data-es="Portafolio para una dise&ntilde;adora de interiores comerciales. Un juego de planos de tres pisos detr&aacute;s de un selector, y cada plano abre a tama&ntilde;o completo.">Portfolio for a commercial interior designer. A three-floor drawing set sits behind a floor picker and each plan opens at full size.</span>
+        <span class="s-tag" data-en="Hand coded" data-es="Escrito a mano">Hand coded</span>
+      </a>
+      <a class="site reveal" href="https://centrocolonapts.com" target="_blank" rel="noopener">
+        <span class="s-idx">02</span>
+        <span class="s-name">Apts. Centro Col&oacute;n</span>
+        <span class="s-desc" data-en="Apartment rental brand in San Jos&eacute;, Costa Rica. I run the brand, the site and the production behind it." data-es="Marca de alquiler de apartamentos en San Jos&eacute;, Costa Rica. Manejo la marca, el sitio y la producci&oacute;n detr&aacute;s.">Apartment rental brand in San Jos&eacute;, Costa Rica. I run the brand, the site and the production behind it.</span>
+        <span class="s-tag" data-en="Brand and site, Spanish" data-es="Marca y sitio, espa&ntilde;ol">Brand and site, Spanish</span>
+      </a>
+      <a class="site reveal" href="https://www.pacificnorthern.com/" target="_blank" rel="noopener">
+        <span class="s-idx">03</span>
+        <span class="s-name">Pacific Northern</span>
+        <span class="s-desc" data-en="Brand and marketing site for the Dallas visual merchandising company serving global luxury houses." data-es="Sitio de marca y mercadeo para la empresa de visual merchandising de Dallas que atiende casas de lujo globales.">Brand and marketing site for the Dallas visual merchandising company serving global luxury houses.</span>
+        <span class="s-tag" data-en="Luxury retail" data-es="Retail de lujo">Luxury retail</span>
+      </a>
+      <a class="site reveal" href="https://heritage-360.netlify.app/" target="_blank" rel="noopener">
+        <span class="s-idx">04</span>
+        <span class="s-name">Heritage 360</span>
+        <span class="s-desc" data-en="A faceless post kit their consultants use on their own, live inside the Heritage 360 consultant hub." data-es="Un kit de publicaciones sin rostro que sus consultores usan por su cuenta, en vivo dentro del hub de Heritage 360.">A faceless post kit their consultants use on their own, live inside the Heritage 360 consultant hub.</span>
+        <span class="s-tag" data-en="Content system, live" data-es="Sistema de contenido, en vivo">Content system, live</span>
+      </a>
+      <a class="site reveal" href="https://creativecravens.github.io/Agi-Truck-Parking/" target="_blank" rel="noopener">
+        <span class="s-idx">05</span>
+        <span class="s-name">AGI Truck Parking</span>
+        <span class="s-desc" data-en="A language picker opens the site, then a clickable plan of all 88 spaces opens a pre-filled enquiry for whichever space you tap." data-es="Un selector de idioma abre el sitio, y luego un plano interactivo de los 88 espacios abre una consulta ya rellenada para el espacio que toque.">A language picker opens the site, then a clickable plan of all 88 spaces opens a pre-filled enquiry for whichever space you tap.</span>
+        <span class="s-tag" data-en="Bilingual, lead capture" data-es="Biling&uuml;e, captura de clientes">Bilingual, lead capture</span>
+      </a>
+      <a class="site reveal" href="https://creativecravens.github.io/For-Jacob/" target="_blank" rel="noopener">
+        <span class="s-idx">06</span>
+        <span class="s-name">Blood in Blackwood</span>
+        <span class="s-desc" data-en="Launch site for a slasher horror novel, dressed as a camera viewfinder with REC timecode and focus marks, built to move readers to Amazon." data-es="Sitio de lanzamiento para una novela de terror, montado como el visor de una c&aacute;mara con timecode REC y marcas de enfoque, hecho para llevar lectores a Amazon.">Launch site for a slasher horror novel, dressed as a camera viewfinder with REC timecode and focus marks, built to move readers to Amazon.</span>
+        <span class="s-tag" data-en="Author marketing" data-es="Mercadeo de autor">Author marketing</span>
+      </a>
+      <a class="site reveal" href="https://creativecravens.github.io/AMARGO-jam/" target="_blank" rel="noopener">
+        <span class="s-idx">07</span>
+        <span class="s-name">Amargo Jam</span>
+        <span class="s-desc" data-en="Fundraising site for a woman-owned, Latina-owned jam kitchen in Dallas, built around a plum and gold identity." data-es="Sitio de recaudaci&oacute;n para una cocina de mermeladas latina y de mujeres en Dallas, construido sobre una identidad ciruela y oro.">Fundraising site for a woman-owned, Latina-owned jam kitchen in Dallas, built around a plum and gold identity.</span>
+        <span class="s-tag" data-en="Fundraising, brand" data-es="Recaudaci&oacute;n, marca">Fundraising, brand</span>
+      </a>
+      <a class="site reveal" href="https://mayrasbeautysalonacademy.squarespace.com/" target="_blank" rel="noopener">
+        <span class="s-idx">08</span>
+        <span class="s-name">Mayra&rsquo;s Beauty Salon Academy</span>
+        <span class="s-desc" data-en="A site for a beauty education academy, built on a platform the client can update herself without calling a developer." data-es="Un sitio para una academia de belleza, en una plataforma que la clienta puede actualizar sola sin llamar a un desarrollador.">A site for a beauty education academy, built on a platform the client can update herself without calling a developer.</span>
+        <span class="s-tag" data-en="Client editable" data-es="Editable por la clienta">Client editable</span>
+      </a>
+      <a class="site reveal" href="https://creativecravens.com" target="_blank" rel="noopener">
+        <span class="s-idx">09</span>
+        <span class="s-name">creativecravens.com</span>
+        <span class="s-desc" data-en="This brand, hand coded from scratch: editorial layout, custom fonts, a real-time WebGL crystal and full English and Spanish pages." data-es="Esta marca, escrita a mano desde cero: maquetaci&oacute;n editorial, tipograf&iacute;as propias, un cristal WebGL en tiempo real y p&aacute;ginas completas en ingl&eacute;s y espa&ntilde;ol.">This brand, hand coded from scratch: editorial layout, custom fonts, a real-time WebGL crystal and full English and Spanish pages.</span>
+        <span class="s-tag" data-en="Own brand, WebGL" data-es="Marca propia, WebGL">Own brand, WebGL</span>
+      </a>
+      <a class="site reveal" href="https://creativecravens.com/myusuals/" target="_blank" rel="noopener">
+        <span class="s-idx">10</span>
+        <span class="s-name">My Usuals</span>
+        <span class="s-desc" data-en="A product for service venues and the regulars who come back. One site serving the guest, the pro and the manager." data-es="Un producto para locales de servicio y los clientes que regresan. Un solo sitio que sirve al cliente, al profesional y al gerente.">A product for service venues and the regulars who come back. One site serving the guest, the pro and the manager.</span>
+        <span class="s-tag" data-en="Product design" data-es="Dise&ntilde;o de producto">Product design</span>
+      </a>
+      <a class="site reveal" href="https://carolinacravens.com/" target="_blank" rel="noopener">
+        <span class="s-idx">11</span>
+        <span class="s-name">carolinacravens.com</span>
+        <span class="s-desc" data-en="The archive, kept as it was. Nine years of branding, campaign, catalog and editorial work, and where the whole thing started in 2016." data-es="El archivo, tal como estaba. Nueve a&ntilde;os de marca, campa&ntilde;a, cat&aacute;logo y trabajo editorial, y donde empez&oacute; todo en 2016.">The archive, kept as it was. Nine years of branding, campaign, catalog and editorial work, and where the whole thing started in 2016.</span>
+        <span class="s-tag" data-en="Archive, 2016" data-es="Archivo, 2016">Archive, 2016</span>
+      </a>
     </div>
   </div>
 </section>
