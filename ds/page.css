@@ -46,6 +46,8 @@
 .c3-band{display:grid;place-items:center;min-height:220px;padding:32px;background:var(--rose);color:var(--white);text-align:center}.c3-band p{max-width:14em;text-wrap:balance}
 .nc-band{padding:clamp(24px,4vw,48px);border:1px solid var(--rule);background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),var(--rule) calc(12.5% - 1px) 12.5%),var(--bg)}
 .nc-band p+p{margin-top:12px;color:var(--text-muted);max-width:34em;font:400 1.05rem/1.55 var(--font-body)}
+.fn-duo{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:8px}.fn-sample{display:grid;justify-items:start;gap:18px}.fn-duo .fn-type-greeting{font-size:clamp(38px,4.4vw,62px)}
+@media (max-width:640px){.fn-duo{grid-template-columns:1fr;justify-items:center;text-align:center}.fn-sample{justify-items:center}.fn-clock{--size:min(78vw,300px)}}
 .dsp .sa-stage{overflow:hidden}
 .dsp .wf{margin:0;max-width:640px}.dsp .wf figcaption{margin-top:10px;font-size:14px;color:var(--lib-text-muted)}
 .dsp .wf-frame{position:relative;overflow:hidden;border:1px solid var(--lib-border);font-size:calc(100cqw/100);line-height:0;background:var(--white)}

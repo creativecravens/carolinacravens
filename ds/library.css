@@ -222,3 +222,6 @@ pre{overflow-x:auto;margin:12px 0 0;padding:16px;background:var(--lib-surface);b
 .cc-root .w-n{box-shadow:0 0 0 1.5px var(--white)}
 .demo .cc-btn,.demo .cc-btn+.cc-btn{margin:0 10px 10px 0}
 .site--foot p{margin-top:8px}
+.fn-sample{display:grid;justify-items:start;gap:16px}.fn-root .demo .fn-type-greeting{margin:0}
+.fn-root .fn-type-greeting{font-size:clamp(40px,7vw,84px)}
+.fn-root .g-table thead th{color:var(--lib-text-muted)}

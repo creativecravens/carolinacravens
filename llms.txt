@@ -59,8 +59,8 @@ Fixed prices rather than quote-on-request.
 - [Home](https://creativecravens.com/): portfolio, case studies, experience.
 - [Services and pricing](https://creativecravens.com/web-design-services.html): the full rate card, 26 services with published prices.
 - [Creative technologist](https://creativecravens.com/creative-technologist.html): websites, online stores, chatbots, WebGL and AI production. Live builds, not mockups.
-- [Design systems](https://creativecravens.com/design-systems.html): seven design systems by Carolina, with the case study: Swiss Aurora, Inkbit, the Legacy Housing brand and stationery systems, Chapter 30, My new chapter, and Creative Cravens, the system behind this site. In Spanish: https://creativecravens.com/design-systems-es.html
-- [Design system library](https://creativecravens.com/design-library.html): the full documentation, with usage guides, wireframes, color, type, 44 live components and measured text contrast.
+- [Design systems](https://creativecravens.com/design-systems.html): eight design systems by Carolina, with the case study: Swiss Aurora, Inkbit, the Legacy Housing brand and stationery systems, Chapter 30, My new chapter, Creative Cravens, the system behind this site, and Feliz 2027, a bilingual New Year card. In Spanish: https://creativecravens.com/design-systems-es.html
+- [Design system library](https://creativecravens.com/design-library.html): the full documentation, with usage guides, wireframes, color, type, 49 live components and measured text contrast.
 - [Direction](https://creativecravens.com/creative-technologist.html#direction): photo, catalog and campaign direction.
 - [Pacific Northern case study](https://creativecravens.com/pacific-northern.html): luxury retail design for LVMH, L'Oreal, Signet and IWC.
 - [Holiday pet portraits](https://creativecravens.com/pet-portraits.html): custom holiday portraits of your dog from one photo, $15.

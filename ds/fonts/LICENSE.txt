@@ -1,15 +1,18 @@
 Fonts in this folder, reduced to the Latin characters these pages use.
 All are licensed under the SIL Open Font License, Version 1.1.
 
+bodoni-moda-400-900.woff2: Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
 bricolage-grotesque-200-800.woff2: Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
 figtree-300-900.woff2: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
 geist-400.woff2: Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+great-vibes-400.woff2: Copyright 2010 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
 ibm-plex-mono-400.woff2: Copyright 2017 IBM Corp. All rights reserved.
 ibm-plex-sans-400.woff2: Copyright 2019 IBM Corp. All rights reserved.
 instrument-serif-400.woff2: Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
 inter-400.woff2: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 jersey-10-100-900.woff2: Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
 jetbrains-mono-400.woff2: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+jost-100-900.woff2: Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
 roboto-400.woff2: Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
 roboto-slab-300.woff2: Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)
 selawik-300.woff2: © 2015 Microsoft Corporation (www.microsoft.com), with Reserved Font Name Selawik. Selawik is a trademark of Microsoft Corporation in the United States and/or other countries.

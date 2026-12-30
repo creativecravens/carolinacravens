@@ -1,9 +1,11 @@
-/* The seven systems as seven strips. Self-contained, so any page can use it. */
+/* The systems as strips. Self-contained, so any page can use it. */
 @font-face{font-family:"S Space";src:url(fonts/strip-space.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"S Serif";src:url(fonts/strip-serif.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"S Slab";src:url(fonts/strip-slab.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"S Selawik";src:url(fonts/strip-selawik.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"S Bricolage";src:url(fonts/strip-bricolage.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"S Vibes";src:url(fonts/strip-vibes.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"S Bodoni";src:url(fonts/strip-bodoni.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"S Jersey";src:url(fonts/strip-jersey.woff2) format("woff2");font-weight:400;font-display:swap}
 .dstrips{display:flex;height:clamp(360px,38vw,520px);margin:0;padding:0;list-style:none;border-radius:26px;overflow:hidden}
 .dstrips li{flex:1 1 0;min-width:0;transition:flex-grow .55s cubic-bezier(.22,.61,.36,1)}
@@ -20,6 +22,7 @@
 .ds-c3{background:#FF5D8F;color:#3A0B24}.ds-c3 b{font-family:"S Bricolage",sans-serif;font-weight:800;letter-spacing:-.035em}
 .ds-nc{background:#0B0B14;color:#F3F3FF}.ds-nc b{font-family:"S Jersey",sans-serif;font-weight:400;font-size:clamp(34px,4.4vw,64px)}
 .ds-cc{background:linear-gradient(160deg,#4F90CD -30%,#1F3864 45%,#13233F);color:#fff}.ds-cc b{font-family:"Inter Tight",Arial,sans-serif;font-weight:800;letter-spacing:-.05em}.ds-cc b em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.02em;color:#7AB0D9}
+.ds-fn{background:linear-gradient(#0B1437 30%,#2A1140 68%,#3B1029);color:#FFFBF2}.ds-fn b{font-family:"S Bodoni",Georgia,serif;font-weight:700;color:#F7E3AE;font-size:clamp(30px,3.6vw,54px)}.ds-fn b em{font-family:"S Vibes",cursive;font-style:normal;font-weight:400;color:#FFFBF2;font-size:1.12em}
 .dstrips a:focus-visible{outline:3px solid #7AB0D9;outline-offset:-6px;border-radius:0}
 @media (hover:hover){.dstrips li:hover{flex-grow:1.7}}
 @media (max-width:760px){
